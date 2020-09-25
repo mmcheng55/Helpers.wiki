@@ -1,4 +1,4 @@
-# Commanders.py
+# Commander.py
 
 Please confirm that you have installed the following modules:
 * treelib
