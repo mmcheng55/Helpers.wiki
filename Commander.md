@@ -6,7 +6,7 @@ Please confirm that you have installed the following modules:
 ## Starting
 We start by importing and creating a Commander object.
 ```python
-from helpers.Commander import Commander
+from helpers import Commander
 
 command = Commander("!")
 ```
@@ -28,7 +28,16 @@ command.run("!ping")
 The console should have this result:
 `Pong!`
 
-### ** You can also define a function and use `command.register()`
+** You can also define a function and use `command.register()`
+
+## Setting other names
+```python
+@command(name="Name") # or @command(names=["name"])
+def a():
+    print("a")
+```
+
+You can call function `a` by !Name or !a
 
 Also, we provide a Tree object. You can use `command.tree.show()` to show the tree
 
