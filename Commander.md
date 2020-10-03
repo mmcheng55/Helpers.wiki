@@ -41,3 +41,16 @@ You can call function `a` by !Name or !a
 
 Also, we provide a Tree object. You can use `command.tree.show()` to show the tree
 
+Supported when `tcp_echo` was out.
+
+Async Support.
+```python
+run_async("cmd")
+```
+
+Command:
+```python
+@command()
+async def a():
+    print("a")
+```
