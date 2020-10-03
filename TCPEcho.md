@@ -15,3 +15,8 @@ async def random_number(): # We use random number as an example.
 ```
 
 So, it will print out the result by returning it back.
+
+Result: `2`
+
+Finally, you will need to run the server by this command.
+```py client.run()```
