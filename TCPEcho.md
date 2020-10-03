@@ -16,6 +16,7 @@ async def random_number(): # We use random number as an example.
 
 So, it will print out the result by returning it back.
 
+You will need a client side which send command `random_number`.
 Result: `2`
 
 Finally, you will need to run the server by this command.
